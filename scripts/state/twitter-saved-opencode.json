@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
+  "ignore_saved_tweets_on_or_before": "2026-12-16",
+  "process_saved_tweets_from": "2026-12-17",
+  "last_run_at": null,
+  "last_success_at": null,
+  "last_seen_tweet_ids": [],
+  "processed_tweet_ids": [],
+  "installed": [],
+  "updated": [],
+  "skipped": [],
+  "notes": [
+    "Initialized by user request on 2026-12-16. Do not process saved tweets dated on/before 2026-12-16.",
+    "Only process items relevant to OpenCode (skills, MCPs, agents, OpenCode plugins/config/workflows).",
+    "Skills and MCPs go in /home/mint/opencode/opencode-mcp-stack. New standalone projects go in a separate private repo under /home/mint/opencode (or as a new private GitHub repo) as appropriate.",
+    "Record every action with tweet id/url, repo/url, decision, and timestamp to avoid repeats."
+  ]
+}
