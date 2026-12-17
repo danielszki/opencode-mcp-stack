@@ -3,9 +3,24 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-17T00:08:18Z",
-  "last_success_at": "2026-12-17T00:08:18Z",
+  "last_run_at": "2026-12-17T08:19:08Z",
+  "last_success_at": "2026-12-17T08:19:08Z",
   "last_seen_tweet_ids": [
+    "2133353572641169547",
+    "2133267581926777249",
+    "2125628138247888904",
+    "2133249621996482596",
+    "2133196503409943039",
+    "2133180949789876479",
+    "2133208473642967542",
+    "2132611604130783547",
+    "2131943864051060925",
+    "2132590945497501891",
+    "2132454567405322505",
+    "2132328367840264442",
+    "2132496028469170620",
+    "2132094435580395832",
+    "2132411702801031480",
     "2132964195440492955",
     "2133257844816224655",
     "2133151911771791797",
@@ -67,7 +82,46 @@
     "2132804364628525138",
     "2132476096700383317",
     "2132894755914760236",
-    "2132517210149024153"
+    "2132517210149024153",
+    "2133267581926777249",
+    "2125628138247888904",
+    "2133249621996482596",
+    "2133196503409943039",
+    "2133353572641169547",
+    "2133180949789876479",
+    "2133208473642967542",
+    "2132611604130783547",
+    "2131943864051060925",
+    "2132590945497501891",
+    "2132454567405322505",
+    "2132328367840264442",
+    "2132496028469170620",
+    "2132094435580395832",
+    "2132411702801031480",
+    "2132050835702218755",
+    "2131338843106222334",
+    "2131897682016784785",
+    "2131871213580677265",
+    "2132051696654131412",
+    "2131914526719119766",
+    "2132099041542508998",
+    "2131445742094946599",
+    "2131425044240998453",
+    "2116376578187780173",
+    "2131703291306250741",
+    "2130103933054193669",
+    "2131511427445690694",
+    "2131470322184732759",
+    "2131405767878037629",
+    "2131022542194512165",
+    "2131060341584912881",
+    "2131108003063693355",
+    "2129630199197110597",
+    "2129258583778873600",
+    "2130703560396476735",
+    "2130705478640353324",
+    "2131019979185127468",
+    "2131117625769885763"
   ],
   "installed": [],
   "updated": [],
@@ -281,12 +335,286 @@
       "decision": "skipped",
       "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
       "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133267581926777249",
+      "tweet_url": "https://x.com/itsbramo/status/2133267581926777249",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (relative ~13h, <=2026-12-16; crypto trading bot, not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2125628138247888904",
+      "tweet_url": "https://x.com/itsbramo/status/2125628138247888904",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2025-11-25; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2133249621996482596",
+      "tweet_url": "https://x.com/xv0idde/status/2133249621996482596",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (relative ~14h, <=2026-12-16; crypto trading, not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2133196503409943039",
+      "tweet_url": "https://x.com/ShenyuanNext/status/2133196503409943039",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (relative ~18h, <=2026-12-16; SEO backlinks list, not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2133353572641169547",
+      "tweet_url": "https://x.com/Mongarde/status/2133353572641169547",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-16 21:08:00Z; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2133180949789876479",
+      "tweet_url": "https://x.com/lwssfxhj/status/2133180949789876479",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-16 12:42:00Z; UI/frontend tools list, not an OpenCode-specific install action)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2133208473642967542",
+      "tweet_url": "https://x.com/fernandapsol/status/2133208473642967542",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-16 14:31:00Z; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132611604130783547",
+      "tweet_url": "https://x.com/outro__matheus/status/2132611604130783547",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-14; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131943864051060925",
+      "tweet_url": "https://x.com/patiinfei/status/2131943864051060925",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-12; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132590945497501891",
+      "tweet_url": "https://x.com/magdiel_rb/status/2132590945497501891",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-14; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132454567405322505",
+      "tweet_url": "https://x.com/fhwofjow51260/status/2132454567405322505",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-14; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132328367840264442",
+      "tweet_url": "https://x.com/wilming/status/2132328367840264442",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-14; security news, not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132496028469170620",
+      "tweet_url": "https://x.com/euyuriadriel/status/2132496028469170620",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-14; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132094435580395832",
+      "tweet_url": "https://x.com/ggboy16888/status/2132094435580395832",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-13; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132411702801031480",
+      "tweet_url": "https://x.com/Mongarde/status/2132411702801031480",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-14; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132050835702218755",
+      "tweet_url": "https://x.com/info_educacao/status/2132050835702218755",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-13; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131338843106222334",
+      "tweet_url": "https://x.com/jonylan/status/2131338843106222334",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-11; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131897682016784785",
+      "tweet_url": "https://x.com/lucass0x/status/2131897682016784785",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-12; design resources list, not OpenCode-specific install)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131871213580677265",
+      "tweet_url": "https://x.com/Huahuazo/status/2131871213580677265",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-12; performance tool mention, no confirmed OpenCode install target)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132051696654131412",
+      "tweet_url": "https://x.com/info_educacao/status/2132051696654131412",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-13; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131914526719119766",
+      "tweet_url": "https://x.com/bianchini_qa2pm/status/2131914526719119766",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-12; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2132099041542508998",
+      "tweet_url": "https://x.com/Mongarde/status/2132099041542508998",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-13; Firecrawl marketing teaser, not OpenCode-specific install/update)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131445742094946599",
+      "tweet_url": "https://x.com/firecrawl/status/2131445742094946599",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-11; not OpenCode-specific install/update)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131425044240998453",
+      "tweet_url": "https://x.com/foodloss_otoko/status/2131425044240998453",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-11; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2116376578187780173",
+      "tweet_url": "https://x.com/foodloss_otoko/status/2116376578187780173",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2025-10-31; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131703291306250741",
+      "tweet_url": "https://x.com/kagya_100start/status/2131703291306250741",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-12; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2130103933054193669",
+      "tweet_url": "https://x.com/kagya_100start/status/2130103933054193669",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-07; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131511427445690694",
+      "tweet_url": "https://x.com/Mongarde/status/2131511427445690694",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-11; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131470322184732759",
+      "tweet_url": "https://x.com/magdiel_rb/status/2131470322184732759",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-11; UI/UX repos list, not OpenCode-specific install action)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131405767878037629",
+      "tweet_url": "https://x.com/Mongarde/status/2131405767878037629",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-11; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131022542194512165",
+      "tweet_url": "https://x.com/yxl44/status/2131022542194512165",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-10; Windows AI agent accelerator mention, no verified OpenCode-relevant install target)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131060341584912881",
+      "tweet_url": "https://x.com/umbarbudin/status/2131060341584912881",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-10; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131108003063693355",
+      "tweet_url": "https://x.com/tthaisviana/status/2131108003063693355",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-10; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2129630199197110597",
+      "tweet_url": "https://x.com/Mongarde/status/2129630199197110597",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-06; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2129258583778873600",
+      "tweet_url": "https://x.com/InvestidorCaut1/status/2129258583778873600",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-06; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2130703560396476735",
+      "tweet_url": "https://x.com/Mongarde/status/2130703560396476735",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-09; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2130705478640353324",
+      "tweet_url": "https://x.com/magdiel_rb/status/2130705478640353324",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-09; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131019979185127468",
+      "tweet_url": "https://x.com/Mongarde/status/2131019979185127468",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-10; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2131117625769885763",
+      "tweet_url": "https://x.com/Mongarde/status/2131117625769885763",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-10; not OpenCode-relevant)",
+      "timestamp": "2026-12-17T08:19:08Z"
     }
   ],
   "notes": [
     "Initialized by user request on 2026-12-16. Do not process saved tweets dated on/before 2026-12-16.",
     "Only process items relevant to OpenCode (skills, MCPs, agents, OpenCode plugins/config/workflows).",
     "Skills and MCPs go in /home/mint/opencode/opencode-mcp-stack. New standalone projects go in a separate private repo under /home/mint/opencode (or as a new private GitHub repo) as appropriate.",
-    "Record every action with tweet id/url, repo/url, decision, and timestamp to avoid repeats."
+    "Record every action with tweet id/url, repo/url, decision, and timestamp to avoid repeats.",
+    "2026-12-17 run: checked X bookmarks via browse (Itens Salvos tab). 39 newly visible tweets were all dated on/before 2026-12-16 or unclear-but-pre-cutoff; none eligible from 2026-12-17. No OpenCode-relevant installs/updates performed. No push performed."
   ]
 }
