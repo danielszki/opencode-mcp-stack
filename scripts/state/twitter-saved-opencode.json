@@ -3,8 +3,8 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-17T08:19:08Z",
-  "last_success_at": "2026-12-17T08:19:08Z",
+  "last_run_at": "2026-12-17T20:44:20Z",
+  "last_success_at": "2026-12-17T20:44:20Z",
   "last_seen_tweet_ids": [
     "2133353572641169547",
     "2133267581926777249",
@@ -123,7 +123,17 @@
     "2131019979185127468",
     "2131117625769885763"
   ],
-  "installed": [],
+  "installed": [
+    {
+      "tweet_id": "2133196503409943039",
+      "tweet_url": "https://x.com/ShenyuanNext/status/2133196503409943039",
+      "source_author": "@ShenyuanNext",
+      "action": "imported_reference_doc",
+      "target": "/home/mint/opencode/opencode-mcp-stack/docs/seo-backlinks-platforms.md",
+      "reason": "User requested exceptional inclusion today; SEO backlinks/platform list useful for site building.",
+      "timestamp": "2026-12-17T20:44:20Z"
+    }
+  ],
   "updated": [],
   "skipped": [
     {
@@ -360,9 +370,11 @@
     {
       "tweet_id": "2133196503409943039",
       "tweet_url": "https://x.com/ShenyuanNext/status/2133196503409943039",
-      "decision": "skipped",
-      "reason": "saved_on_or_before_2026-12-16_cutoff (relative ~18h, <=2026-12-16; SEO backlinks list, not OpenCode-relevant)",
-      "timestamp": "2026-12-17T08:19:08Z"
+      "decision": "imported_exception",
+      "reason": "imported_exception_2026-12-17: SEO/backlinks platform list useful for site building; saved as docs/seo-backlinks-platforms.md (originally skipped by 2026-12-16 cutoff)",
+      "timestamp": "2026-12-17T20:44:20Z",
+      "imported_path": "docs/seo-backlinks-platforms.md",
+      "tweet_posted_at": "2026-12-16T13:44:13.000Z"
     },
     {
       "tweet_id": "2133353572641169547",
