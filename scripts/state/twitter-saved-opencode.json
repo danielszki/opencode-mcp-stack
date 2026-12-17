@@ -3,13 +3,286 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": null,
-  "last_success_at": null,
-  "last_seen_tweet_ids": [],
-  "processed_tweet_ids": [],
+  "last_run_at": "2026-12-17T00:08:18Z",
+  "last_success_at": "2026-12-17T00:08:18Z",
+  "last_seen_tweet_ids": [
+    "2132964195440492955",
+    "2133257844816224655",
+    "2133151911771791797",
+    "2133033801400176921",
+    "2133256479926861967",
+    "2133232876082590148",
+    "2133230996388827377",
+    "2133199644893249637",
+    "2133198760008392892",
+    "2133161623997260092",
+    "2133211014065733958",
+    "2133190193863631234",
+    "2133175818516107746",
+    "2133007972993315067",
+    "2132787431975862334",
+    "2132807069547868490",
+    "2132833218374041642",
+    "2132707958719172798",
+    "2132991094853898529",
+    "2132464692937339265",
+    "2132868322274283529",
+    "2132940580380356752",
+    "2132828092775244148",
+    "2132981749449736298",
+    "2132890936388518303",
+    "2132801809576346061",
+    "2132804364628525138",
+    "2132476096700383317",
+    "2132894755914760236",
+    "2132517210149024153"
+  ],
+  "processed_tweet_ids": [
+    "2132964195440492955",
+    "2133257844816224655",
+    "2133151911771791797",
+    "2133033801400176921",
+    "2133256479926861967",
+    "2133232876082590148",
+    "2133230996388827377",
+    "2133199644893249637",
+    "2133198760008392892",
+    "2133161623997260092",
+    "2133211014065733958",
+    "2133190193863631234",
+    "2133175818516107746",
+    "2133007972993315067",
+    "2132787431975862334",
+    "2132807069547868490",
+    "2132833218374041642",
+    "2132707958719172798",
+    "2132991094853898529",
+    "2132464692937339265",
+    "2132868322274283529",
+    "2132940580380356752",
+    "2132828092775244148",
+    "2132981749449736298",
+    "2132890936388518303",
+    "2132801809576346061",
+    "2132804364628525138",
+    "2132476096700383317",
+    "2132894755914760236",
+    "2132517210149024153"
+  ],
   "installed": [],
   "updated": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "tweet_id": "2132964195440492955",
+      "tweet_url": "https://x.com/denziideng/status/2132964195440492955",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133257844816224655",
+      "tweet_url": "https://x.com/magdiel_rb/status/2133257844816224655",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133151911771791797",
+      "tweet_url": "https://x.com/FxTraderCourse/status/2133151911771791797",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133033801400176921",
+      "tweet_url": "https://x.com/FxTraderCourse/status/2133033801400176921",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133256479926861967",
+      "tweet_url": "https://x.com/reporterenato/status/2133256479926861967",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133232876082590148",
+      "tweet_url": "https://x.com/magdiel_rb/status/2133232876082590148",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133230996388827377",
+      "tweet_url": "https://x.com/sundarpichai/status/2133230996388827377",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133199644893249637",
+      "tweet_url": "https://x.com/Metropoles/status/2133199644893249637",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133198760008392892",
+      "tweet_url": "https://x.com/info_educacao/status/2133198760008392892",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133161623997260092",
+      "tweet_url": "https://x.com/nxrskyz/status/2133161623997260092",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133211014065733958",
+      "tweet_url": "https://x.com/Mongarde/status/2133211014065733958",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133190193863631234",
+      "tweet_url": "https://x.com/rickazzevedo/status/2133190193863631234",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133175818516107746",
+      "tweet_url": "https://x.com/info_educacao/status/2133175818516107746",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2133007972993315067",
+      "tweet_url": "https://x.com/facildan/status/2133007972993315067",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132787431975862334",
+      "tweet_url": "https://x.com/pharmyna/status/2132787431975862334",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132807069547868490",
+      "tweet_url": "https://x.com/Shannnu_18/status/2132807069547868490",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132833218374041642",
+      "tweet_url": "https://x.com/gelorria/status/2132833218374041642",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132707958719172798",
+      "tweet_url": "https://x.com/kaigooddev/status/2132707958719172798",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132991094853898529",
+      "tweet_url": "https://x.com/Mongarde/status/2132991094853898529",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132464692937339265",
+      "tweet_url": "https://x.com/gldgab/status/2132464692937339265",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132868322274283529",
+      "tweet_url": "https://x.com/DiariodaCPTM/status/2132868322274283529",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132940580380356752",
+      "tweet_url": "https://x.com/pedrobarretto_/status/2132940580380356752",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132828092775244148",
+      "tweet_url": "https://x.com/Gustavo_Hermont/status/2132828092775244148",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132981749449736298",
+      "tweet_url": "https://x.com/AraujoWhittaker/status/2132981749449736298",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132890936388518303",
+      "tweet_url": "https://x.com/atakantech/status/2132890936388518303",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132801809576346061",
+      "tweet_url": "https://x.com/MaisNewsOficial/status/2132801809576346061",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132804364628525138",
+      "tweet_url": "https://x.com/okapi_fukugyo/status/2132804364628525138",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132476096700383317",
+      "tweet_url": "https://x.com/okapi_fukugyo/status/2132476096700383317",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132894755914760236",
+      "tweet_url": "https://x.com/Mongarde/status/2132894755914760236",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    },
+    {
+      "tweet_id": "2132517210149024153",
+      "tweet_url": "https://x.com/magdiel_rb/status/2132517210149024153",
+      "decision": "skipped",
+      "reason": "saved_on_or_before_2026-12-16_cutoff (date <= 2026-12-16; only process from 2026-12-17)",
+      "timestamp": "2026-12-17T00:08:18Z"
+    }
+  ],
   "notes": [
     "Initialized by user request on 2026-12-16. Do not process saved tweets dated on/before 2026-12-16.",
     "Only process items relevant to OpenCode (skills, MCPs, agents, OpenCode plugins/config/workflows).",
