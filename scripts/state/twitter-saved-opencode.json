@@ -3,9 +3,11 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-17T20:44:20Z",
-  "last_success_at": "2026-12-17T20:44:20Z",
+  "last_run_at": "2026-12-18T08:13:40Z",
+  "last_success_at": "2026-12-18T08:13:40Z",
   "last_seen_tweet_ids": [
+    "2133415635900334482",
+    "2133622429734097390",
     "2133353572641169547",
     "2133267581926777249",
     "2125628138247888904",
@@ -121,7 +123,9 @@
     "2130703560396476735",
     "2130705478640353324",
     "2131019979185127468",
-    "2131117625769885763"
+    "2131117625769885763",
+    "2133622429734097390",
+    "2133415635900334482"
   ],
   "installed": [
     {
@@ -132,6 +136,16 @@
       "target": "/home/mint/opencode/opencode-mcp-stack/docs/seo-backlinks-platforms.md",
       "reason": "User requested exceptional inclusion today; SEO backlinks/platform list useful for site building.",
       "timestamp": "2026-12-17T20:44:20Z"
+    },
+    {
+      "tweet_id": "2133622429734097390",
+      "tweet_url": "https://x.com/MatheusGK/status/2133622429734097390",
+      "source_author": "@MatheusGK",
+      "action": "installed_skill",
+      "target": "/home/mint/opencode/opencode-mcp-stack/skills/seo-local-keyword-research/SKILL.md",
+      "reason": "Actionable free local SEO keyword-research workflow (Google autocomplete, alphabet trick, PAA/related searches, Google Trends, AI grouping by intent) directly useful for site building with OpenCode.",
+      "tweet_posted_at": "2026-12-17",
+      "timestamp": "2026-12-18T08:13:40Z"
     }
   ],
   "updated": [],
@@ -620,6 +634,15 @@
       "decision": "skipped",
       "reason": "saved_on_or_before_2026-12-16_cutoff (posted 2026-12-10; not OpenCode-relevant)",
       "timestamp": "2026-12-17T08:19:08Z"
+    },
+    {
+      "tweet_id": "2133415635900334482",
+      "tweet_url": "https://x.com/pdralnk/status/2133415635900334482",
+      "source_author": "@pdralnk",
+      "decision": "skipped",
+      "repo_url": "https://github.com/alenkpedro/bots-open-source",
+      "reason": "Standalone personal assistant app (Mac/Windows/VPS, AGPL) that optionally uses OpenCode as one engine; not an OpenCode skill/MCP/plugin/config/workflow and not a site-building resource. Heavy install outside focused OpenCode scope.",
+      "timestamp": "2026-12-18T08:13:40Z"
     }
   ],
   "notes": [
@@ -627,6 +650,7 @@
     "Only process items relevant to OpenCode (skills, MCPs, agents, OpenCode plugins/config/workflows).",
     "Skills and MCPs go in /home/mint/opencode/opencode-mcp-stack. New standalone projects go in a separate private repo under /home/mint/opencode (or as a new private GitHub repo) as appropriate.",
     "Record every action with tweet id/url, repo/url, decision, and timestamp to avoid repeats.",
-    "2026-12-17 run: checked X bookmarks via browse (Itens Salvos tab). 39 newly visible tweets were all dated on/before 2026-12-16 or unclear-but-pre-cutoff; none eligible from 2026-12-17. No OpenCode-relevant installs/updates performed. No push performed."
+    "2026-12-17 run: checked X bookmarks via browse (Itens Salvos tab). 39 newly visible tweets were all dated on/before 2026-12-16 or unclear-but-pre-cutoff; none eligible from 2026-12-17. No OpenCode-relevant installs/updates performed. No push performed.",
+    "2026-12-18 run: checked X bookmarks via browse (Itens Salvos tab, 69 unique visible). 2 new tweets dated 2026-12-17: installed skill seo-local-keyword-research from @MatheusGK thread; skipped @pdralnk standalone bots-open-source repo. No opencode-x-imports changes."
   ]
 }
