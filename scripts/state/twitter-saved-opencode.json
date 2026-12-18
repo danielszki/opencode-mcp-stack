@@ -3,7 +3,7 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-18T08:13:40Z",
+  "last_run_at": "2026-12-18T07:57:20Z",
   "last_success_at": "2026-12-18T08:13:40Z",
   "last_seen_tweet_ids": [
     "2133415635900334482",
@@ -146,6 +146,16 @@
       "reason": "Actionable free local SEO keyword-research workflow (Google autocomplete, alphabet trick, PAA/related searches, Google Trends, AI grouping by intent) directly useful for site building with OpenCode.",
       "tweet_posted_at": "2026-12-17",
       "timestamp": "2026-12-18T08:13:40Z"
+    },
+    {
+      "tweet_id": "2133415635900334482",
+      "tweet_url": "https://x.com/pdralnk/status/2133415635900334482",
+      "source_author": "@pdralnk",
+      "action": "cloned_standalone_repo",
+      "target": "/home/mint/opencode/bots-open-source",
+      "repo_url": "https://github.com/alenkpedro/bots-open-source",
+      "reason": "User requested install after review. Standalone Bots personal-assistant app (AGPL-3.0) cloned as separate repo under /home/mint/opencode.",
+      "timestamp": "2026-12-18T07:57:20Z"
     }
   ],
   "updated": [],
@@ -639,10 +649,12 @@
       "tweet_id": "2133415635900334482",
       "tweet_url": "https://x.com/pdralnk/status/2133415635900334482",
       "source_author": "@pdralnk",
-      "decision": "skipped",
+      "decision": "installed_on_user_request",
       "repo_url": "https://github.com/alenkpedro/bots-open-source",
-      "reason": "Standalone personal assistant app (Mac/Windows/VPS, AGPL) that optionally uses OpenCode as one engine; not an OpenCode skill/MCP/plugin/config/workflow and not a site-building resource. Heavy install outside focused OpenCode scope.",
-      "timestamp": "2026-12-18T08:13:40Z"
+      "reason": "Originally skipped as standalone/non-OpenCode-core; user explicitly requested install. Cloned to /home/mint/opencode/bots-open-source.",
+      "timestamp": "2026-12-18T08:13:40Z",
+      "updated_at": "2026-12-18T07:57:20Z",
+      "installed_path": "/home/mint/opencode/bots-open-source"
     }
   ],
   "notes": [
@@ -651,6 +663,7 @@
     "Skills and MCPs go in /home/mint/opencode/opencode-mcp-stack. New standalone projects go in a separate private repo under /home/mint/opencode (or as a new private GitHub repo) as appropriate.",
     "Record every action with tweet id/url, repo/url, decision, and timestamp to avoid repeats.",
     "2026-12-17 run: checked X bookmarks via browse (Itens Salvos tab). 39 newly visible tweets were all dated on/before 2026-12-16 or unclear-but-pre-cutoff; none eligible from 2026-12-17. No OpenCode-relevant installs/updates performed. No push performed.",
-    "2026-12-18 run: checked X bookmarks via browse (Itens Salvos tab, 69 unique visible). 2 new tweets dated 2026-12-17: installed skill seo-local-keyword-research from @MatheusGK thread; skipped @pdralnk standalone bots-open-source repo. No opencode-x-imports changes."
+    "2026-12-18 run: checked X bookmarks via browse (Itens Salvos tab, 69 unique visible). 2 new tweets dated 2026-12-17: installed skill seo-local-keyword-research from @MatheusGK thread; skipped @pdralnk standalone bots-open-source repo. No opencode-x-imports changes.",
+    "2026-12-18 follow-up: user requested installing previously skipped 2133415635900334482 (@pdralnk, bots-open-source). Cloned https://github.com/alenkpedro/bots-open-source to /home/mint/opencode/bots-open-source. State updated; no push pending for cloned repo (upstream clone)."
   ]
 }
