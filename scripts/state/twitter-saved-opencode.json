@@ -3,8 +3,8 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-18T07:57:20Z",
-  "last_success_at": "2026-12-18T08:13:40Z",
+  "last_run_at": "2026-12-19T11:41:29Z",
+  "last_success_at": "2026-12-19T11:41:29Z",
   "last_seen_tweet_ids": [
     "2133415635900334482",
     "2133622429734097390",
@@ -52,7 +52,15 @@
     "2132804364628525138",
     "2132476096700383317",
     "2132894755914760236",
-    "2132517210149024153"
+    "2132517210149024153",
+    "2133803220481061167",
+    "2134109217791397954",
+    "2133930537526137011",
+    "2134098137681666312",
+    "2133947901126566279",
+    "2134002004230045794",
+    "2134014086379876562",
+    "2134044306281234509"
   ],
   "processed_tweet_ids": [
     "2132964195440492955",
@@ -125,7 +133,15 @@
     "2131019979185127468",
     "2131117625769885763",
     "2133622429734097390",
-    "2133415635900334482"
+    "2133415635900334482",
+    "2133803220481061167",
+    "2134109217791397954",
+    "2133930537526137011",
+    "2134098137681666312",
+    "2133947901126566279",
+    "2134002004230045794",
+    "2134014086379876562",
+    "2134044306281234509"
   ],
   "installed": [
     {
@@ -156,6 +172,49 @@
       "repo_url": "https://github.com/alenkpedro/bots-open-source",
       "reason": "User requested install after review. Standalone Bots personal-assistant app (AGPL-3.0) cloned as separate repo under /home/mint/opencode.",
       "timestamp": "2026-12-18T07:57:20Z"
+    },
+    {
+      "tweet_id": "2133803220481061167",
+      "tweet_url": "https://x.com/gengdaJ/status/2133803220481061167",
+      "source_author": "@gengdaJ",
+      "action": "installed_skill",
+      "target": "/home/mint/opencode/opencode-mcp-stack/skills/yichen-research/SKILL.md",
+      "global_path": "/home/mint/.config/opencode/skills/yichen-research",
+      "repo_url": "https://github.com/mcncarl/yichen-research-skill",
+      "source_commit": "e50619ea24a0fac679ea644fe87623c37e4ff005",
+      "version": "0.16.0",
+      "reason": "Actionable open-source research skill (MIT) covering 16 social platforms with bundled Python CLI, offline CSV/free sources and optional paid supplement; installable in OpenCode and useful for market/competitor/site research. Verified --version and matrix.",
+      "tweet_posted_at": "2026-12-18",
+      "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2134109217791397954",
+      "tweet_url": "https://x.com/paulo_hfs/status/2134109217791397954",
+      "source_author": "@paulo_hfs",
+      "action": "installed_skill",
+      "target": "/home/mint/opencode/opencode-mcp-stack/skills/impeccable/SKILL.md",
+      "global_path": "/home/mint/.config/opencode/skills/impeccable",
+      "command_path": "/home/mint/opencode/opencode-mcp-stack/commands/impeccable.md",
+      "command_global_path": "/home/mint/.config/opencode/commands/impeccable.md",
+      "repo_url": "https://github.com/pbakaus/impeccable",
+      "source_commit": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6",
+      "version": "4.13.16",
+      "reason": "OpenCode-compatible frontend design skill (Apache 2.0) with 24 commands for building/critiquing/polishing sites and UI, plus /impeccable command; directly useful for site building with OpenCode. Verified launcher --version 4.13.16.",
+      "tweet_posted_at": "2026-12-19",
+      "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2133930537526137011",
+      "tweet_url": "https://x.com/Jackmudr/status/2133930537526137011",
+      "source_author": "@Jackmudr",
+      "action": "installed_standalone_in_x_imports",
+      "target": "/home/mint/opencode/opencode-x-imports/imports/harness2",
+      "repo_url": "https://github.com/google-research/harness2",
+      "source_commit": "6868817518876de8fd170c6a8354daca273b6191",
+      "version": "0.1.0",
+      "reason": "Google Research Harness^2 (Apache 2.0) recursive agent-harness optimization framework with OpenCode executor support and editable prompts/memory/tools/skills/subagents/plugins. Added as submodule in private opencode-x-imports; created Python 3.12 venv with render extras and verified harness2-demo.",
+      "tweet_posted_at": "2026-12-18",
+      "timestamp": "2026-12-19T11:41:29Z"
     }
   ],
   "updated": [],
@@ -655,6 +714,51 @@
       "timestamp": "2026-12-18T08:13:40Z",
       "updated_at": "2026-12-18T07:57:20Z",
       "installed_path": "/home/mint/opencode/bots-open-source"
+    },
+    {
+      "tweet_id": "2134098137681666312",
+      "tweet_url": "https://x.com/0xGky/status/2134098137681666312",
+      "source_author": "@0xGky",
+      "decision": "skipped",
+      "reason": "Generic list of free-forever VPS/cloud hosting providers; not OpenCode-specific and no installable OpenCode skill/MCP/plugin/config or site-building workflow beyond generic hosting.",
+      "tweet_posted_at": "2026-12-18",
+      "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2133947901126566279",
+      "tweet_url": "https://x.com/RachidSettas/status/2133947901126566279",
+      "source_author": "@RachidSettas",
+      "decision": "skipped",
+      "reason": "LiveKit Agents open-source realtime voice AI framework; generic voice-agent framework with no OpenCode integration or actionable site-building resource.",
+      "tweet_posted_at": "2026-12-18",
+      "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2134002004230045794",
+      "tweet_url": "https://x.com/hgg1668/status/2134002004230045794",
+      "source_author": "@hgg1668",
+      "decision": "skipped",
+      "reason": "AWS promotion for free Claude access (image); not an OpenCode-relevant installable resource.",
+      "tweet_posted_at": "2026-12-19",
+      "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2134014086379876562",
+      "tweet_url": "https://x.com/InvestidorCaut1/status/2134014086379876562",
+      "source_author": "@InvestidorCaut1",
+      "decision": "skipped",
+      "reason": "haja.chat open-source WhatsApp messenger for AI agents; not an OpenCode skill/MCP/plugin/config and not directly actionable for site building.",
+      "tweet_posted_at": "2026-12-19",
+      "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2134044306281234509",
+      "tweet_url": "https://x.com/magdiel_rb/status/2134044306281234509",
+      "source_author": "@magdiel_rb",
+      "decision": "skipped",
+      "reason": "ChatGPT official marketing plugin; proprietary OpenAI plugin, not OpenCode-compatible and not installable for OpenCode.",
+      "tweet_posted_at": "2026-12-19",
+      "timestamp": "2026-12-19T11:41:29Z"
     }
   ],
   "notes": [
@@ -664,6 +768,7 @@
     "Record every action with tweet id/url, repo/url, decision, and timestamp to avoid repeats.",
     "2026-12-17 run: checked X bookmarks via browse (Itens Salvos tab). 39 newly visible tweets were all dated on/before 2026-12-16 or unclear-but-pre-cutoff; none eligible from 2026-12-17. No OpenCode-relevant installs/updates performed. No push performed.",
     "2026-12-18 run: checked X bookmarks via browse (Itens Salvos tab, 69 unique visible). 2 new tweets dated 2026-12-17: installed skill seo-local-keyword-research from @MatheusGK thread; skipped @pdralnk standalone bots-open-source repo. No opencode-x-imports changes.",
-    "2026-12-18 follow-up: user requested installing previously skipped 2133415635900334482 (@pdralnk, bots-open-source). Cloned https://github.com/alenkpedro/bots-open-source to /home/mint/opencode/bots-open-source. State updated; no push pending for cloned repo (upstream clone)."
+    "2026-12-18 follow-up: user requested installing previously skipped 2133415635900334482 (@pdralnk, bots-open-source). Cloned https://github.com/alenkpedro/bots-open-source to /home/mint/opencode/bots-open-source. State updated; no push pending for cloned repo (upstream clone).",
+    "2026-12-19 run: checked X bookmarks via browse (Itens Salvos tab, 17 unique visible; 8 new eligible dated 2026-12-18/19). Installed skills yichen-research (mcncarl, MIT) and impeccable (pbakaus, Apache 2.0, v4.13.16) in stack + ~/.config/opencode/skills, plus /impeccable command in commands/ and ~/.config/opencode/commands; installed google-research/harness2 (Apache 2.0) as submodule in opencode-x-imports/imports/harness2 with Python 3.12 venv (render extras) and verified demo. Skipped 5 non-OpenCode tweets. No updates to existing installs."
   ]
 }

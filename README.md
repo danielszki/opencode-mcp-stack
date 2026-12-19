@@ -14,10 +14,13 @@ clonado em outra máquina e reinstalado de forma reproduzível.
   (de Felipe Basurto — ver `docs/unslop-ui.md`), `humanizer` (Siqi Chen — ver
   `docs/humanizer.md`), as 9 skills de prospecção do `garimpo`
   (Matheus Mongarde, MIT — ver `docs/garimpo.md`), a skill `chicote`
-  (Matheus Mongarde, MIT — ver `docs/chicote.md`) e as 7 skills do `openmotion`
+  (Matheus Mongarde, MIT — ver `docs/chicote.md`), `impeccable` (pbakaus,
+  Apache 2.0 — ver `docs/impeccable.md`), `yichen-research` (mcncarl, MIT —
+  ver `docs/yichen-research.md`) e as 7 skills do `openmotion`
   (nexu-io, Apache 2.0 — ver `docs/openmotion.md`). O grosso é o **registry do
   autoskills**: 203 skills de stack (118 tecnologias) — ver
   `docs/autoskills-registry.md`.
+- `commands/` — comandos slash do OpenCode (`impeccable.md` fornece `/impeccable`).
 - `plugins/` — plugins e marketplace.
 - `config/opencode.json.template` — config do OpenCode com placeholders `__HOME__`.
 - `scripts/install.sh` — instala tudo.

@@ -20,6 +20,7 @@ cobertura completa e flags em `docs/autoskills-registry.md`.
 | Skill | Autor | Repo | Licença |
 |---|---|---|---|
 | `openmotion` (+ 6 especialistas) | nexu-io | https://github.com/nexu-io/openmotion | Apache 2.0 |
+| `impeccable` | Paul Bakaus (pbakaus) | https://github.com/pbakaus/impeccable | Apache 2.0 |
 
 ## Instaladas (MIT)
 
@@ -33,6 +34,7 @@ cobertura completa e flags em `docs/autoskills-registry.md`.
 | `humanizer` | Siqi Chen | https://github.com/blader/humanizer | MIT |
 | `00-operador-garimpo` … `08-arquitetura-operacao-24-7` (9 skills) | Matheus Mongarde | https://github.com/matheusmongarde/garimpo | MIT |
 | `chicote` | Matheus Mongarde | https://github.com/matheusmongarde/chicote | MIT |
+| `yichen-research` | mcncarl | https://github.com/mcncarl/yichen-research-skill | MIT |
 
 ### chicote
 Constrói sites e landing pages que vendem e depois mede a página num Chromium
@@ -85,6 +87,21 @@ Figuras isométricas interativas que explicam ideias técnicas como objetos
 físicos reais (SVG, opcional WebGL shaders e 3D, PDF A4 imprimível).
 Framework-free (TS/JS) e React/Next.js. Requer Node.js 20.10+ e Chrome/Chromium
 para os checks.
+
+### impeccable (Apache 2.0)
+Vocabulário de design para agentes de código com 24 comandos (`init`,
+`document`, `critique`, `audit`, `polish`, `bolder`, `quieter`, `harden`,
+`typeset`, `layout`, `animate`, `adapt`, `optimize`, `live`, `generate` etc.)
+para criar, revisar e polir sites, landing pages, dashboards, componentes e
+telas nativas. Inclui o comando `/impeccable` em `commands/impeccable.md`.
+Detalhes em `docs/impeccable.md`.
+
+### yichen-research (MIT)
+Pesquisa posts, perfis, comentários, transcrições e tendências públicas em 16
+plataformas (X, TikTok, YouTube, Reddit, LinkedIn, Instagram, Bilibili, Weibo,
+WeChat, Zhihu, Douyin, Xiaohongshu, Kuaishou, Facebook, Threads etc.). Funciona
+offline com CSV e com fontes gratuitas; Python 3.9+ padrão, sem chave. Detalhes
+em `docs/yichen-research.md`.
 
 ## Skills iart.ai (motion graphics / vídeo)
 
