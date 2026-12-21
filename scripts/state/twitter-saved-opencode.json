@@ -3,26 +3,31 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-19T11:41:29Z",
-  "last_success_at": "2026-12-19T11:41:29Z",
+  "last_run_at": "2026-12-21T23:58:51Z",
+  "last_success_at": "2026-12-21T23:58:51Z",
   "last_seen_tweet_ids": [
-    "2133415635900334482",
+    "2134907219208482973",
+    "2135014007010410964",
+    "2134652979647074446",
+    "2134904700139098178",
+    "2134848582549221448",
+    "2134881183091601773",
+    "2134098137681666312",
+    "2133803220481061167",
+    "2133947901126566279",
+    "2134002004230045794",
+    "2134109217791397954",
+    "2134014086379876562",
+    "2134044306281234509",
+    "2133930537526137011",
     "2133622429734097390",
-    "2133353572641169547",
+    "2133415635900334482",
     "2133267581926777249",
-    "2125628138247888904",
     "2133249621996482596",
     "2133196503409943039",
+    "2133353572641169547",
     "2133180949789876479",
     "2133208473642967542",
-    "2132611604130783547",
-    "2131943864051060925",
-    "2132590945497501891",
-    "2132454567405322505",
-    "2132328367840264442",
-    "2132496028469170620",
-    "2132094435580395832",
-    "2132411702801031480",
     "2132964195440492955",
     "2133257844816224655",
     "2133151911771791797",
@@ -43,24 +48,7 @@
     "2132707958719172798",
     "2132991094853898529",
     "2132464692937339265",
-    "2132868322274283529",
-    "2132940580380356752",
-    "2132828092775244148",
-    "2132981749449736298",
-    "2132890936388518303",
-    "2132801809576346061",
-    "2132804364628525138",
-    "2132476096700383317",
-    "2132894755914760236",
-    "2132517210149024153",
-    "2133803220481061167",
-    "2134109217791397954",
-    "2133930537526137011",
-    "2134098137681666312",
-    "2133947901126566279",
-    "2134002004230045794",
-    "2134014086379876562",
-    "2134044306281234509"
+    "2132868322274283529"
   ],
   "processed_tweet_ids": [
     "2132964195440492955",
@@ -141,7 +129,13 @@
     "2133947901126566279",
     "2134002004230045794",
     "2134014086379876562",
-    "2134044306281234509"
+    "2134044306281234509",
+    "2134907219208482973",
+    "2135014007010410964",
+    "2134652979647074446",
+    "2134904700139098178",
+    "2134848582549221448",
+    "2134881183091601773"
   ],
   "installed": [
     {
@@ -759,6 +753,60 @@
       "reason": "ChatGPT official marketing plugin; proprietary OpenAI plugin, not OpenCode-compatible and not installable for OpenCode.",
       "tweet_posted_at": "2026-12-19",
       "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2134907219208482973",
+      "tweet_url": "https://x.com/2363yzzy/status/2134907219208482973",
+      "source_author": "@2363yzzy",
+      "decision": "skipped",
+      "reason": "Chinese thread listing 8 generic GitHub repos for AI side-hustle/money-making (ai-money-maker-handbook, awesome, remote work, Telegram, datasets, Xianyu monitor, n8n, quant trading) aimed at Muse; no OpenCode-specific skill/MCP/plugin or actionable site-building resource.",
+      "tweet_posted_at": "2026-12-21",
+      "timestamp": "2026-12-21T23:58:51Z"
+    },
+    {
+      "tweet_id": "2135014007010410964",
+      "tweet_url": "https://x.com/yapaydunyaIar/status/2135014007010410964",
+      "source_author": "@yapaydunyaIar",
+      "decision": "skipped",
+      "reason": "Promotional spam for gpt-astra-free.pages.dev claiming free GPT-Astra access; not an OpenCode-aligned installable resource and likely low-trust.",
+      "tweet_posted_at": "2026-12-21",
+      "timestamp": "2026-12-21T23:58:51Z"
+    },
+    {
+      "tweet_id": "2134652979647074446",
+      "tweet_url": "https://x.com/abrahubstudio/status/2134652979647074446",
+      "source_author": "@abrahubstudio",
+      "decision": "skipped",
+      "reason": "Meta Ads strategy article (Portuguese) on making money with ads; marketing opinion/lead magnet, no installable OpenCode skill/MCP/workflow or site-building resource.",
+      "tweet_posted_at": "2026-12-20",
+      "timestamp": "2026-12-21T23:58:51Z"
+    },
+    {
+      "tweet_id": "2134904700139098178",
+      "tweet_url": "https://x.com/nhutqui2309/status/2134904700139098178",
+      "source_author": "@nhutqui2309",
+      "decision": "skipped",
+      "reason": "Promotional link nolimitai.app/ultra offering 'free Claude Ultra/GPT-6.3 Astra'; not an OpenCode-relevant installable resource.",
+      "tweet_posted_at": "2026-12-21",
+      "timestamp": "2026-12-21T23:58:51Z"
+    },
+    {
+      "tweet_id": "2134848582549221448",
+      "tweet_url": "https://x.com/nhutqui2309/status/2134848582549221448",
+      "source_author": "@nhutqui2309",
+      "decision": "skipped",
+      "reason": "OVHcloud promotion for ~€200 free cloud credits; generic hosting promo, no OpenCode-specific install or site-building workflow.",
+      "tweet_posted_at": "2026-12-20",
+      "timestamp": "2026-12-21T23:58:51Z"
+    },
+    {
+      "tweet_id": "2134881183091601773",
+      "tweet_url": "https://x.com/Ruth_Celyn/status/2134881183091601773",
+      "source_author": "@Ruth_Celyn",
+      "decision": "skipped",
+      "reason": "Promotional duplicate spam for gpt-astra-free.pages.dev; not OpenCode-relevant.",
+      "tweet_posted_at": "2026-12-21",
+      "timestamp": "2026-12-21T23:58:51Z"
     }
   ],
   "notes": [
@@ -769,6 +817,7 @@
     "2026-12-17 run: checked X bookmarks via browse (Itens Salvos tab). 39 newly visible tweets were all dated on/before 2026-12-16 or unclear-but-pre-cutoff; none eligible from 2026-12-17. No OpenCode-relevant installs/updates performed. No push performed.",
     "2026-12-18 run: checked X bookmarks via browse (Itens Salvos tab, 69 unique visible). 2 new tweets dated 2026-12-17: installed skill seo-local-keyword-research from @MatheusGK thread; skipped @pdralnk standalone bots-open-source repo. No opencode-x-imports changes.",
     "2026-12-18 follow-up: user requested installing previously skipped 2133415635900334482 (@pdralnk, bots-open-source). Cloned https://github.com/alenkpedro/bots-open-source to /home/mint/opencode/bots-open-source. State updated; no push pending for cloned repo (upstream clone).",
-    "2026-12-19 run: checked X bookmarks via browse (Itens Salvos tab, 17 unique visible; 8 new eligible dated 2026-12-18/19). Installed skills yichen-research (mcncarl, MIT) and impeccable (pbakaus, Apache 2.0, v4.13.16) in stack + ~/.config/opencode/skills, plus /impeccable command in commands/ and ~/.config/opencode/commands; installed google-research/harness2 (Apache 2.0) as submodule in opencode-x-imports/imports/harness2 with Python 3.12 venv (render extras) and verified demo. Skipped 5 non-OpenCode tweets. No updates to existing installs."
+    "2026-12-19 run: checked X bookmarks via browse (Itens Salvos tab, 17 unique visible; 8 new eligible dated 2026-12-18/19). Installed skills yichen-research (mcncarl, MIT) and impeccable (pbakaus, Apache 2.0, v4.13.16) in stack + ~/.config/opencode/skills, plus /impeccable command in commands/ and ~/.config/opencode/commands; installed google-research/harness2 (Apache 2.0) as submodule in opencode-x-imports/imports/harness2 with Python 3.12 venv (render extras) and verified demo. Skipped 5 non-OpenCode tweets. No updates to existing installs.",
+    "2026-12-21 run: checked X bookmarks via browse (Itens Salvos tab selected, 43 unique visible after full scroll; 6 new eligible tweets dated 2026-12-20/21). All 6 skipped: generic AI side-hustle GitHub list aimed at Muse, Meta Ads strategy article, and 4 free-access/cloud-credit promo threads. No OpenCode-relevant installs/updates; no opencode-x-imports changes; no push."
   ]
 }
