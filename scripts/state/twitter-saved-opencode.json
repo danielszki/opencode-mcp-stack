@@ -3,9 +3,17 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-21T23:58:51Z",
-  "last_success_at": "2026-12-21T23:58:51Z",
+  "last_run_at": "2026-12-22T08:04:31Z",
+  "last_success_at": "2026-12-22T08:04:31Z",
   "last_seen_tweet_ids": [
+    "2134922067237871645",
+    "2135094177352609922",
+    "2135076585615298669",
+    "2134911869416808690",
+    "2135065261757661267",
+    "2134724432212209736",
+    "2135052511086334443",
+    "2134786386305912985",
     "2134907219208482973",
     "2135014007010410964",
     "2134652979647074446",
@@ -35,20 +43,7 @@
     "2133256479926861967",
     "2133232876082590148",
     "2133230996388827377",
-    "2133199644893249637",
-    "2133198760008392892",
-    "2133161623997260092",
-    "2133211014065733958",
-    "2133190193863631234",
-    "2133175818516107746",
-    "2133007972993315067",
-    "2132787431975862334",
-    "2132807069547868490",
-    "2132833218374041642",
-    "2132707958719172798",
-    "2132991094853898529",
-    "2132464692937339265",
-    "2132868322274283529"
+    "2133199644893249637"
   ],
   "processed_tweet_ids": [
     "2132964195440492955",
@@ -135,7 +130,15 @@
     "2134652979647074446",
     "2134904700139098178",
     "2134848582549221448",
-    "2134881183091601773"
+    "2134881183091601773",
+    "2134922067237871645",
+    "2135094177352609922",
+    "2135076585615298669",
+    "2134911869416808690",
+    "2135065261757661267",
+    "2134724432212209736",
+    "2135052511086334443",
+    "2134786386305912985"
   ],
   "installed": [
     {
@@ -209,6 +212,36 @@
       "reason": "Google Research Harness^2 (Apache 2.0) recursive agent-harness optimization framework with OpenCode executor support and editable prompts/memory/tools/skills/subagents/plugins. Added as submodule in private opencode-x-imports; created Python 3.12 venv with render extras and verified harness2-demo.",
       "tweet_posted_at": "2026-12-18",
       "timestamp": "2026-12-19T11:41:29Z"
+    },
+    {
+      "tweet_id": "2134911869416808690",
+      "tweet_url": "https://x.com/jackluos3lpo/status/2134911869416808690",
+      "source_author": "@jackluos3lpo",
+      "action": "imported_reference_doc",
+      "target": "/home/mint/opencode/opencode-mcp-stack/docs/ui-frontend-libraries.md",
+      "reason": "Curated UI/animation component libraries useful for building polished sites with OpenCode (React Bits, Aceternity UI, Motion Primitives, Cult UI, Animate UI, Libraries.dev); saved as actionable reference doc.",
+      "tweet_posted_at": "2026-12-21",
+      "timestamp": "2026-12-22T08:04:31Z"
+    },
+    {
+      "tweet_id": "2135052511086334443",
+      "tweet_url": "https://x.com/db_goyoung/status/2135052511086334443",
+      "source_author": "@db_goyoung",
+      "action": "imported_security_advisory_doc",
+      "target": "/home/mint/opencode/opencode-mcp-stack/docs/security-skills-sh-leaderboardcoup-2026-12.md",
+      "reason": "Security advisory relevant to OpenCode skill installs: skills.sh leaderboard poisoning/malicious skills (JFrog LeaderboardCoup, 2026-12-21). Actionable verification/mitigation checklist saved.",
+      "tweet_posted_at": "2026-12-21",
+      "timestamp": "2026-12-22T08:04:31Z"
+    },
+    {
+      "tweet_id": "2134786386305912985",
+      "tweet_url": "https://x.com/Gustavo_Hermont/status/2134786386305912985",
+      "source_author": "@Gustavo_Hermont",
+      "action": "imported_reference_doc",
+      "target": "/home/mint/opencode/opencode-mcp-stack/docs/seo-geo-aeo-ai-search.md",
+      "reason": "Actionable GEO/AEO/AI-search indexing checklist for sites built with OpenCode (content structure, AI crawler discoverability, indexing signals, measurement).",
+      "tweet_posted_at": "2026-12-20",
+      "timestamp": "2026-12-22T08:04:31Z"
     }
   ],
   "updated": [],
@@ -807,6 +840,51 @@
       "reason": "Promotional duplicate spam for gpt-astra-free.pages.dev; not OpenCode-relevant.",
       "tweet_posted_at": "2026-12-21",
       "timestamp": "2026-12-21T23:58:51Z"
+    },
+    {
+      "tweet_id": "2134922067237871645",
+      "tweet_url": "https://x.com/arinomama_1000/status/2134922067237871645",
+      "source_author": "@arinomama_1000",
+      "decision": "skipped",
+      "reason": "Forex/EA investing content; not OpenCode-relevant and no installable artifact.",
+      "timestamp": "2026-12-22T08:04:31Z",
+      "tweet_posted_at": "2026-12-21"
+    },
+    {
+      "tweet_id": "2135094177352609922",
+      "tweet_url": "https://x.com/slicingoncrypto/status/2135094177352609922",
+      "source_author": "@slicingoncrypto",
+      "decision": "skipped",
+      "reason": "Crypto orderbook/heatmap trading bot; not OpenCode-relevant.",
+      "timestamp": "2026-12-22T08:04:31Z",
+      "tweet_posted_at": "2026-12-21"
+    },
+    {
+      "tweet_id": "2135076585615298669",
+      "tweet_url": "https://x.com/lwssfxhj/status/2135076585615298669",
+      "source_author": "@lwssfxhj",
+      "decision": "skipped",
+      "reason": "Muse-specific prompt for auto-browsing X/learning skills; not OpenCode-relevant and unsafe auto-install pattern.",
+      "timestamp": "2026-12-22T08:04:31Z",
+      "tweet_posted_at": "2026-12-21"
+    },
+    {
+      "tweet_id": "2135065261757661267",
+      "tweet_url": "https://x.com/magdiel_rb/status/2135065261757661267",
+      "source_author": "@magdiel_rb",
+      "decision": "skipped",
+      "reason": "Retweet of Stanford CS329Z agent-engineering course materials; useful reference but no installable OpenCode skill/MCP/plugin/workflow artifact to add.",
+      "timestamp": "2026-12-22T08:04:31Z",
+      "tweet_posted_at": "2026-12-21"
+    },
+    {
+      "tweet_id": "2134724432212209736",
+      "tweet_url": "https://x.com/Diyi_Yang/status/2134724432212209736",
+      "source_author": "@Diyi_Yang",
+      "decision": "skipped",
+      "reason": "Stanford CS329Z course announcement (slides/recordings/homework public); reference-only, no installable OpenCode artifact.",
+      "timestamp": "2026-12-22T08:04:31Z",
+      "tweet_posted_at": "2026-12-20"
     }
   ],
   "notes": [
@@ -818,6 +896,7 @@
     "2026-12-18 run: checked X bookmarks via browse (Itens Salvos tab, 69 unique visible). 2 new tweets dated 2026-12-17: installed skill seo-local-keyword-research from @MatheusGK thread; skipped @pdralnk standalone bots-open-source repo. No opencode-x-imports changes.",
     "2026-12-18 follow-up: user requested installing previously skipped 2133415635900334482 (@pdralnk, bots-open-source). Cloned https://github.com/alenkpedro/bots-open-source to /home/mint/opencode/bots-open-source. State updated; no push pending for cloned repo (upstream clone).",
     "2026-12-19 run: checked X bookmarks via browse (Itens Salvos tab, 17 unique visible; 8 new eligible dated 2026-12-18/19). Installed skills yichen-research (mcncarl, MIT) and impeccable (pbakaus, Apache 2.0, v4.13.16) in stack + ~/.config/opencode/skills, plus /impeccable command in commands/ and ~/.config/opencode/commands; installed google-research/harness2 (Apache 2.0) as submodule in opencode-x-imports/imports/harness2 with Python 3.12 venv (render extras) and verified demo. Skipped 5 non-OpenCode tweets. No updates to existing installs.",
-    "2026-12-21 run: checked X bookmarks via browse (Itens Salvos tab selected, 43 unique visible after full scroll; 6 new eligible tweets dated 2026-12-20/21). All 6 skipped: generic AI side-hustle GitHub list aimed at Muse, Meta Ads strategy article, and 4 free-access/cloud-credit promo threads. No OpenCode-relevant installs/updates; no opencode-x-imports changes; no push."
+    "2026-12-21 run: checked X bookmarks via browse (Itens Salvos tab selected, 43 unique visible after full scroll; 6 new eligible tweets dated 2026-12-20/21). All 6 skipped: generic AI side-hustle GitHub list aimed at Muse, Meta Ads strategy article, and 4 free-access/cloud-credit promo threads. No OpenCode-relevant installs/updates; no opencode-x-imports changes; no push.",
+    "2026-12-22 run: checked X bookmarks via browse (Itens Salvos tab selected, 38 unique visible after scroll). 8 new eligible tweets (2026-12-20/21). Installed/imported 3 reference docs: ui-frontend-libraries.md (UI libs for site building), security-skills-sh-leaderboardcoup-2026-12.md (skills.sh malware advisory), seo-geo-aeo-ai-search.md (GEO/AEO checklist). Skipped 5 non-installable/non-relevant (forex EA, crypto bot, Muse auto-learn prompt, Stanford CS329Z reference-only x2). No opencode-x-imports changes; no push."
   ]
 }
