@@ -1,0 +1,36 @@
+/* Peças extras do modo "vitrine". Carregue depois de vitrine.css. Código próprio desta skill (MIT). */
+.vt-fala { min-height: 2.6em; font-size: 16px; line-height: 1.3; text-wrap: balance; }
+.vt-chip { min-height: 44px; padding: 0 17px; border: 0; border-radius: 99px; background: var(--vt-cor); color: var(--vt-tinta); font-size: 16px; font-weight: 600; cursor: pointer; transition: transform .16s var(--vt-sai); } .vt-chip:active { transform: scale(.96); }
+
+/* cartas: aprovar ou passar */
+.vt-pilha { position: relative; margin: 12px 18px 26px; min-height: 330px; touch-action: pan-y; }
+.vt-carta { --n: 0; position: absolute; inset: 0; display: flex; flex-direction: column; gap: 4px; padding: 22px; border-radius: 22px; background: #fff; color: #16171c; cursor: grab; user-select: none; transform: translateY(calc(var(--n) * 9px)) scale(calc(1 - var(--n) * .035)); transition: transform .38s var(--vt-sai), opacity .3s; }
+.vt-carta small { color: #555965; font-size: 16px; } .vt-carta strong { margin: 14px 0 8px; padding: 20px; border-radius: 16px; background: var(--vt-cor); color: var(--vt-tinta); font: 900 clamp(28px, 2.4vw, 36px)/.95 var(--vt-titulo); }
+.vt-carta.is-solta { transition: none; cursor: grabbing; } .vt-carta.is-foi { opacity: 0; pointer-events: none; }
+.vt-carta i { position: absolute; top: 18px; right: 18px; padding: 4px 14px; border-radius: 10px; background: #1f9d55; color: #fff; font: 700 24px/1.2 var(--vt-titulo); opacity: 0; transform: rotate(6deg); } .vt-carta .is-nao { background: #d3283d; }
+.vt-fim { position: absolute; inset: 0; display: grid; align-content: center; gap: 14px; text-align: center; animation: vt-chega .4s .2s var(--vt-sai) both; }
+.vt-decide { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 18px 16px; } .vt-decide .vt-bt:not(.is-fosco) { background: var(--vt-cor); color: var(--vt-tinta); } .vt-capa .vt-decide .is-fosco { background: #343742; color: #fff; } .vt-decide .is-fosco[hidden] + .vt-bt, .vt-decide .vt-fala { grid-column: 1 / -1; }
+
+/* conversa */
+.vt-conversa { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; } .vt-fio { display: flex; flex-direction: column; gap: 8px; height: 320px; padding: 12px 18px; overflow-y: auto; } .vt-fio::before { content: ''; margin-top: auto; }
+.vt-fio p { align-self: flex-start; max-width: 84%; padding: 10px 14px; border-radius: 18px 18px 18px 5px; background: var(--vt-peca); font-size: 16.5px; line-height: 1.35; overflow-wrap: anywhere; animation: vt-chega .3s var(--vt-sai); } .vt-fio .is-meu { align-self: flex-end; border-radius: 18px 18px 5px; background: var(--vt-cor); color: var(--vt-tinta); }
+.vt-chips { display: flex; flex-wrap: wrap; gap: 8px; min-height: 54px; padding: 4px 18px 10px; } .vt-conversa .vt-chip { background: #343742; color: #fff; }
+.vt-escreve { display: flex; gap: 8px; padding: 0 18px 18px; } .vt-escreve input { flex: 1; min-width: 0; min-height: 52px; padding: 0 18px; border: 0; border-radius: 99px; background: var(--vt-peca); color: #fff; font: inherit; } .vt-escreve input::placeholder { color: #a9adb8; } .vt-escreve .vt-bt { background: var(--vt-cor); color: var(--vt-tinta); }
+
+/* trocas: antes e depois com placar */
+.vt-antes-depois { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(310px, 1fr); border-radius: 28px; overflow: hidden; background: var(--vt-cartao); color: #f3f4f6; }
+.vt-trocas { display: grid; align-content: center; gap: 16px; padding: clamp(18px, 2vw, 28px); } .vt-placar { display: flex; align-items: center; gap: 14px; min-height: 66px; font-size: 18px; line-height: 1.2; } .vt-placar strong { color: var(--vt-cor); font: 900 84px/.75 var(--vt-titulo); } .vt-trocas .vt-bt { background: var(--vt-cor); color: var(--vt-tinta); }
+.vt-chaves { display: grid; gap: 8px; } .vt-chave { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 54px; padding: 8px 16px; border: 0; border-radius: 16px; background: var(--vt-peca); font-weight: 600; text-align: left; cursor: pointer; } .vt-chave:hover { background: #30333d; }
+.vt-chave i { flex: none; width: 50px; height: 30px; padding: 4px; border-radius: 99px; background: #565b69; transition: background .2s; } .vt-chave i::after { content: ''; display: block; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .22s var(--vt-sai); } .vt-chave[aria-pressed='true'] i { background: var(--vt-cor); } .vt-chave[aria-pressed='true'] i::after { transform: translateX(20px); background: var(--vt-tinta); }
+
+/* cofre: a porta gira e mostra o prêmio */
+.vt-cofre { perspective: 1400px; background: var(--vt-tinta); } .vt-cofre > * { grid-area: 1 / 1 / -1 / -1; } .vt-porta, .vt-dentro { display: grid; align-content: center; justify-items: center; gap: 16px; padding: 28px; text-align: center; }
+.vt-porta { z-index: 1; border-radius: inherit; background: var(--vt-porta, #8c1226); color: #fff; transform-origin: 0 50%; transition: transform .9s cubic-bezier(.6, 0, .3, 1), visibility 0s .9s; } .is-aberto .vt-porta { transform: rotateY(-104deg); visibility: hidden; } .vt-cofre h2 { font-size: 40px !important; }
+.vt-dentro { color: var(--vt-cor); } .vt-dentro .vt-bt, .vt-porta .vt-bt { background: var(--vt-ouro); color: #120d02; } .vt-rodas { display: flex; gap: 12px; } .vt-roda { display: grid; gap: 6px; }
+.vt-roda button { width: 66px; height: 44px; border: 0; border-radius: 12px; background: rgb(255 255 255 / .16); font-size: 24px; line-height: 1; cursor: pointer; } .vt-roda button:hover { background: rgb(255 255 255 / .26); } .vt-roda b { display: grid; place-items: center; height: 84px; border-radius: 14px; background: #fff3e2; color: #2a0308; font: 900 62px/1 var(--vt-titulo); }
+.vt-rodas.is-treme { animation: vt-treme .4s; } @keyframes vt-treme { 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
+
+/* rolagem: cena presa que anda com o dedo */
+.vt-rolagem { --p: 0; position: relative; height: var(--altura, 350vh); } .vt-fixo { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; place-items: center; } .vt-fixo video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.vt-passo { position: absolute; left: var(--vt-margem); right: var(--vt-margem); bottom: 12vh; opacity: 0; transform: translateY(24px); transition: opacity .35s, transform .5s var(--vt-sai); font: 900 clamp(40px, 7vw, 110px)/.88 var(--vt-titulo); text-wrap: balance; } .vt-passo.is-vez { opacity: 1; transform: none; }
+@media (max-width: 900px) { .vt-antes-depois { grid-template-columns: minmax(0, 1fr); } }

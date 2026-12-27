@@ -1,0 +1,40 @@
+/* Peças extras. Funcionam em qualquer versão: a cor vem de --ci-acento. */
+.vr-numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.vr-numero { position: relative; overflow: hidden; min-height: 170px; padding: 20px; border-radius: 24px; background: color-mix(in srgb, var(--tinta-1) 5%, var(--superficie)); color: var(--tinta-1); }
+.vr-numero.is-forte { background: #1c1c21; color: #f5f5f4; }
+.vr-numero.is-quente { background: color-mix(in srgb, var(--ci-acento) 16%, var(--superficie)); }
+.vr-numero h3 { margin: 0; font-size: 14.5px; font-weight: 600; }
+.vr-numero strong { display: block; margin-top: 16px; font-family: var(--fonte-numero, inherit); font-size: 52px; line-height: 1; font-weight: 700; white-space: nowrap; }
+.vr-numero p { position: relative; z-index: 1; margin: 10px 0 0; font-size: 13px; opacity: 0.75; }
+.vr-numero > svg { position: absolute; right: -8px; bottom: -14px; width: 92px; height: 92px; opacity: 0.22; stroke-width: 1.2; }
+.vr-marca { position: absolute; right: 22px; top: 20px; width: 14px; height: 20px; background: linear-gradient(105deg, transparent 0 18%, var(--ci-acento) 18% 38%, transparent 38% 62%, currentColor 62% 82%, transparent 82%); opacity: 0.85; }
+
+.vr-blocos { display: flex; justify-content: space-around; align-items: flex-end; height: 300px; }
+.vr-bloco-col { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 62px; height: 100%; justify-content: flex-end; background: linear-gradient(var(--linha), var(--linha)) center top / 2px calc(100% - 24px) no-repeat; }
+.vr-bloco-col i { flex: none; width: 100%; height: 17px; border-radius: 6px; background: radial-gradient(circle, #fff 0 2.5px, transparent 3px), color-mix(in srgb, var(--ci-acento) 26%, var(--superficie)); }
+.vr-bloco-col.is-atual i { background: radial-gradient(circle, #fff 0 2.5px, transparent 3px), var(--ci-acento); }
+.vr-bloco-col small { font-size: 12px; color: var(--tinta-3); }
+
+.vr-anel { --p: 64; display: grid; place-items: center; width: 190px; aspect-ratio: 1; margin: 6px auto; border-radius: 50%; background: radial-gradient(closest-side, var(--superficie) 80%, transparent 81%), conic-gradient(var(--ci-acento) calc(var(--p) * 1%), var(--rebaixo) 0); }
+.vr-anel strong { font-family: var(--fonte-numero, inherit); font-size: 44px; font-weight: 700; }
+
+.vr-pesos { display: grid; gap: 12px; }
+.vr-peso { display: grid; grid-template-columns: 130px 1fr 28px; align-items: center; gap: 12px; font-size: 13px; }
+.vr-peso > span { position: relative; height: 7px; margin: 0 12px; border-radius: 4px; background: var(--rebaixo); }
+.vr-peso > span::before, .vr-peso > span::after { content: ''; position: absolute; top: -7px; width: 5px; height: 21px; border-radius: 3px; background: var(--tinta-1); }
+.vr-peso > span::before { left: -9px; } .vr-peso > span::after { right: -9px; }
+.vr-peso b { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--ci-acento); }
+.vr-peso em { font-style: normal; text-align: right; }
+
+.vr-calor { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; text-align: center; }
+.vr-calor > small { font-size: 12px; color: var(--tinta-3); }
+.vr-calor > span { --v: 0; display: grid; place-content: center; aspect-ratio: 1; border-radius: 14px; background: color-mix(in srgb, var(--ci-acento) calc(var(--v) * 1%), transparent); font-size: 13px; }
+
+.vr-horas { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; align-items: end; gap: 6px; height: 110px; }
+.vr-horas > span { display: grid; justify-items: center; align-content: end; gap: 6px; font-size: 11.5px; color: var(--tinta-3); }
+.vr-horas i { width: 100%; height: max(8px, var(--h, 0px)); border-radius: 6px; border: 1px dashed var(--linha-forte); }
+.vr-horas > span[style] i { border: 0; background: var(--ci-acento); }
+
+.vr-grade { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+.vr-grade > .k-painel { margin: 0; }
+@media (max-width: 900px) { .vr-grade { grid-template-columns: 1fr; } }

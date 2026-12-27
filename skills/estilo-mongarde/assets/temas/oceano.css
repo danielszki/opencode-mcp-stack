@@ -1,0 +1,3 @@
+/* Versão "oceano". Carregue depois de original/styles.css e original/kit.css. Use <html data-estilo="oceano">. */
+:root[data-estilo='oceano'] { --ci-acento: #2563eb; --ci-acento-claro: #bcd3fb; }
+:root[data-estilo='oceano']:not([data-theme='dark']) { --fundo: #f2f5fa; --sidebar-bg: #f8fafd; --k-fundo: #f2f5fa; }

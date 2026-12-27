@@ -3,9 +3,15 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-26T08:07:45Z",
-  "last_success_at": "2026-12-26T08:07:45Z",
+  "last_run_at": "2026-12-27T08:12:46Z",
+  "last_success_at": "2026-12-27T08:12:46Z",
   "last_seen_tweet_ids": [
+    "2136711761487425866",
+    "2136797713148915988",
+    "2136786609211379926",
+    "2136542745884021135",
+    "2136366627012923532",
+    "2136797671822160003",
     "2133211014065733958",
     "2133190193863631234",
     "2133175818516107746",
@@ -49,38 +55,7 @@
     "2131022542194512165",
     "2131060341584912881",
     "2131108003063693355",
-    "2129630199197110597",
-    "2129258583778873600",
-    "2130703560396476735",
-    "2130705478640353324",
-    "2131019979185127468",
-    "2131117625769885763",
-    "2130332458302230988",
-    "2129999379482468608",
-    "2130074803294073239",
-    "2130057199867265216",
-    "2129866521656836411",
-    "2129946784386719860",
-    "2129954175890944298",
-    "2130107089896841656",
-    "2130058570339320225",
-    "2129901240494829973",
-    "2129690141967143410",
-    "2129917408861114828",
-    "2129920107329773886",
-    "2129391778814210254",
-    "2129539097207394742",
-    "2129673198601990331",
-    "2129405925597336004",
-    "2129653096959914328",
-    "2129522487373484205",
-    "2129514987857281113",
-    "2129496063283257648",
-    "2129486493920231807",
-    "2129559706934903185",
-    "2129515975875727413",
-    "2128561736353779733",
-    "2128366690182533334"
+    "2129630199197110597"
   ],
   "processed_tweet_ids": [
     "2132964195440492955",
@@ -368,7 +343,13 @@
     "2121641209852772818",
     "2121638284077989889",
     "2121315520016441422",
-    "2121595480094167435"
+    "2121595480094167435",
+    "2136711761487425866",
+    "2136797713148915988",
+    "2136786609211379926",
+    "2136542745884021135",
+    "2136366627012923532",
+    "2136797671822160003"
   ],
   "installed": [
     {
@@ -506,6 +487,26 @@
       "reason": "From GitTrend0x list: reverse-api-engineer (MIT) explicitly supports OpenCode/Codex/Cursor/Claude Code; actionable skill for reverse-engineering websites into typed API clients (useful for site building/integrations). Installed skill in stack+global. Other listed repos skipped/not installed: harness2 already present in opencode-x-imports; NVIDIA/NOCA, NVIDIA/garak, deepseek-ai/3FS not OpenCode-specific install targets.",
       "tweet_posted_at": "2026-12-22",
       "timestamp": "2026-12-23T08:18:03Z"
+    },
+    {
+      "tweet_id": "2136797713148915988",
+      "tweet_url": "https://x.com/Mongarde/status/2136797713148915988",
+      "author": "@Mongarde",
+      "repo_url": "https://github.com/xCONEx/estilo-mongarde",
+      "action": "installed",
+      "target": "skills/estilo-mongarde (also ~/.config/opencode/skills/estilo-mongarde)",
+      "reason": "Skill OpenCode/site-building: aplica estilo visual Mongarde/ZapFlow para dashboards/landing pages (modos painel/vitrine/carteira/garimpo). MIT; copiado de skill/estilo-mongarde.",
+      "timestamp": "2026-12-27T08:12:46Z"
+    },
+    {
+      "tweet_id": "2136786609211379926",
+      "tweet_url": "https://x.com/magdiel_rb/status/2136786609211379926",
+      "author": "@magdiel_rb",
+      "repo_url": "https://github.com/snapcndev/snapcn",
+      "action": "installed",
+      "target": "skills/remotion-launch-video (also ~/.config/opencode/skills/remotion-launch-video)",
+      "reason": "Skill útil para construir/melhorar sites com OpenCode: cria vídeos de lançamento/promo (Remotion + snapcn) para landing pages/produtos. MIT; copiado de skills/remotion-launch-video.",
+      "timestamp": "2026-12-27T08:12:46Z"
     }
   ],
   "updated": [
@@ -1331,6 +1332,42 @@
       "count": 169,
       "reason": "169 visible bookmark IDs older than cutoff boundary (all < 2133353572641169547, on/before 2026-12-16 context) added to processed_tweet_ids to avoid reprocessing; no OpenCode-relevant evaluation needed.",
       "timestamp": "2026-12-25T08:29:30Z"
+    },
+    {
+      "tweet_id": "2136711761487425866",
+      "tweet_url": "https://x.com/chaozuoye/status/2136711761487425866",
+      "author": "@chaozuoye",
+      "repo_url": "https://github.com/nekt0/free-trading-apis",
+      "action": "skip_not_opencode",
+      "reason": "Lista de APIs de trading cripto; não é skill/MCP/plugin/workflow para OpenCode nem diretamente útil para construir/melhorar sites com OpenCode.",
+      "timestamp": "2026-12-27T08:12:46Z"
+    },
+    {
+      "tweet_id": "2136542745884021135",
+      "tweet_url": "https://x.com/iskunzhenbai/status/2136542745884021135",
+      "author": "@iskunzhenbai",
+      "repo_url": null,
+      "action": "skip_not_opencode",
+      "reason": "Lista de plugins/skills para ecossistema Muse; não é para OpenCode.",
+      "timestamp": "2026-12-27T08:12:46Z"
+    },
+    {
+      "tweet_id": "2136366627012923532",
+      "tweet_url": "https://x.com/crbpite8/status/2136366627012923532",
+      "author": "@crbpite8",
+      "repo_url": null,
+      "action": "skip_not_opencode",
+      "reason": "Bots de trading meme-coin Solana/Base; fora do escopo OpenCode/site-building.",
+      "timestamp": "2026-12-27T08:12:46Z"
+    },
+    {
+      "tweet_id": "2136797671822160003",
+      "tweet_url": "https://x.com/Mongarde/status/2136797671822160003",
+      "author": "@Mongarde",
+      "repo_url": "https://github.com/xCONEx/estilo-mongarde",
+      "action": "skip_duplicate_context",
+      "reason": "Tweet relacionado/mesmo conteúdo do 2136797713148915988; já instalado via tweet principal.",
+      "timestamp": "2026-12-27T08:12:46Z"
     }
   ],
   "notes": [

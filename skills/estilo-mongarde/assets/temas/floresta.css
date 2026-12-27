@@ -1,0 +1,3 @@
+/* Versão "floresta". Carregue depois de original/styles.css e original/kit.css. Use <html data-estilo="floresta">. */
+:root[data-estilo='floresta'] { --ci-acento: #15803d; --ci-acento-claro: #bfe3cb; }
+:root[data-estilo='floresta']:not([data-theme='dark']) { --fundo: #f2f5f2; --sidebar-bg: #f9fbf9; --k-fundo: #f2f5f2; }

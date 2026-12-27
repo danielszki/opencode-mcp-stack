@@ -1,0 +1,5 @@
+/* Versão "energia": fundo quente, acento coral-terra, menu ativo claro, números condensados.
+   Carregue depois de original/styles.css e original/kit.css. Use <html data-estilo="energia">. */
+:root[data-estilo='energia'] { --ci-acento: #d9573a; --ci-acento-claro: #f4cfc6; --fonte-numero: 'Barlow Condensed', 'Plus Jakarta Sans Variable', sans-serif; }
+:root[data-estilo='energia']:not([data-theme='dark']) { --fundo: #f5f4f2; --sidebar-bg: #fbfbfa; --k-fundo: #f5f4f2; }
+:root[data-estilo='energia'] .nav-item.active { background: var(--superficie); color: var(--tinta-1); border-color: var(--linha); box-shadow: 0 8px 18px -10px rgb(17 19 24 / 0.3); }
