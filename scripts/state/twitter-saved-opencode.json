@@ -3,9 +3,12 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-27T08:12:46Z",
-  "last_success_at": "2026-12-27T08:12:46Z",
+  "last_run_at": "2026-12-28T08:02:46Z",
+  "last_success_at": "2026-12-28T08:02:46Z",
   "last_seen_tweet_ids": [
+    "2137330186840396031",
+    "2137135184050815096",
+    "2137237774482960440",
     "2136711761487425866",
     "2136797713148915988",
     "2136786609211379926",
@@ -52,10 +55,7 @@
     "2131511427445690694",
     "2131470322184732759",
     "2131405767878037629",
-    "2131022542194512165",
-    "2131060341584912881",
-    "2131108003063693355",
-    "2129630199197110597"
+    "2131022542194512165"
   ],
   "processed_tweet_ids": [
     "2132964195440492955",
@@ -349,7 +349,10 @@
     "2136786609211379926",
     "2136542745884021135",
     "2136366627012923532",
-    "2136797671822160003"
+    "2136797671822160003",
+    "2137330186840396031",
+    "2137135184050815096",
+    "2137237774482960440"
   ],
   "installed": [
     {
@@ -507,6 +510,17 @@
       "target": "skills/remotion-launch-video (also ~/.config/opencode/skills/remotion-launch-video)",
       "reason": "Skill útil para construir/melhorar sites com OpenCode: cria vídeos de lançamento/promo (Remotion + snapcn) para landing pages/produtos. MIT; copiado de skills/remotion-launch-video.",
       "timestamp": "2026-12-27T08:12:46Z"
+    },
+    {
+      "tweet_id": "2137330186840396031",
+      "tweet_url": "https://x.com/magdiel_rb/status/2137330186840396031",
+      "author": "@magdiel_rb",
+      "action": "installed_skill",
+      "target": "skills/proposta-interativa/SKILL.md",
+      "global_path": "/home/mint/.config/opencode/skills/proposta-interativa",
+      "reason": "Workflow acionável para construir sites/propostas com OpenCode: página HTML única de orçamento interativo com 3 pacotes, adicionais por checkbox, total/prazo em tempo real (tabular-nums) e WhatsApp pré-preenchido. Transformado em skill instalável no stack e global.",
+      "tweet_posted_at": "2026-12-27",
+      "timestamp": "2026-12-28T08:02:46Z"
     }
   ],
   "updated": [
@@ -1368,6 +1382,24 @@
       "action": "skip_duplicate_context",
       "reason": "Tweet relacionado/mesmo conteúdo do 2136797713148915988; já instalado via tweet principal.",
       "timestamp": "2026-12-27T08:12:46Z"
+    },
+    {
+      "tweet_id": "2137135184050815096",
+      "tweet_url": "https://x.com/zettelkastten/status/2137135184050815096",
+      "source_author": "@zettelkastten",
+      "decision": "skipped",
+      "reason": "Lista de repos GitHub de trading/memecoins (solana-agent-kit, pump.fun sniper, copytrading Meteora LP, claude-trading-skills, dlmm-sdk); fora do escopo OpenCode/site-building.",
+      "tweet_posted_at": "2026-12-27",
+      "timestamp": "2026-12-28T08:02:46Z"
+    },
+    {
+      "tweet_id": "2137237774482960440",
+      "tweet_url": "https://x.com/HadiATG666/status/2137237774482960440",
+      "source_author": "@HadiATG666",
+      "decision": "skipped",
+      "reason": "Promoção de VPS grátis (devsky.cloud) voltada a Muse/agentes; hospedagem genérica sem recurso instalável específico para OpenCode ou workflow de construção de sites.",
+      "tweet_posted_at": "2026-12-27",
+      "timestamp": "2026-12-28T08:02:46Z"
     }
   ],
   "notes": [
