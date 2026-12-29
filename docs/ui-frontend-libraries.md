@@ -25,3 +25,22 @@ Lista curada de bibliotecas de componentes/animações para melhorar UI de sites
 - Confirmar stack alvo (React/Next/shadcn/Tailwind/Framer Motion) antes de copiar código.
 - Preferir componentes acessíveis (teclado, reduced-motion, contraste) e medir impacto em bundle/performance.
 - Para motion, combinar com skills `motion-design` e `60fps-animation` quando aplicável.
+
+## Adições (fonte: @halfxai, 2026-12-28)
+
+Fonte: https://x.com/halfxai/status/2137719526162858209 (capturado em 2026-12-29). Bibliotecas de animação UI open-source úteis para sites:
+
+7. **Liquid Glass React** (`rdev/liquid-glass-react`) — efeito vidro líquido/lente (estilo Apple).
+   - https://github.com/rdev/liquid-glass-react
+8. **Motion** (`motiondivision/motion`) — animações com springs/layout fluido (ex-Framer Motion).
+   - https://github.com/motiondivision/motion
+9. **NumberFlow** (`barvian/number-flow`) — transições animadas de números/dígitos.
+   - https://github.com/barvian/number-flow
+10. **dnd kit** (`clauderic/dnd-kit`) — drag-and-drop acessível para React.
+    - https://github.com/clauderic/dnd-kit
+11. **Magic UI** (`magicuidesign/magicui`) — componentes/microinterações prontas (React/Tailwind).
+    - https://github.com/magicuidesign/magicui
+12. **Bezier Easing** (`gre/bezier-easing`) — utilitário de easing cubic-bezier para controlar ritmo de animação.
+    - https://github.com/gre/bezier-easing
+
+Nota: "Motion Primitives" (já listado acima) e "Motion" (motiondivision/motion) são projetos diferentes; confirmar qual atende o stack antes de instalar.

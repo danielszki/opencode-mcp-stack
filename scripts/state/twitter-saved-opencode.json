@@ -3,9 +3,16 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-28T08:02:46Z",
-  "last_success_at": "2026-12-28T08:02:46Z",
+  "last_run_at": "2026-12-29T08:10:01Z",
+  "last_success_at": "2026-12-29T08:10:01Z",
   "last_seen_tweet_ids": [
+    "2137719526162858209",
+    "2137678519446438205",
+    "2137502947429040315",
+    "2137534239742587003",
+    "2137481181897625825",
+    "2137430405007409317",
+    "2137405298893533666",
     "2137330186840396031",
     "2137135184050815096",
     "2137237774482960440",
@@ -35,27 +42,7 @@
     "2132894755914760236",
     "2132517210149024153",
     "2132611604130783547",
-    "2131943864051060925",
-    "2132590945497501891",
-    "2132454567405322505",
-    "2132328367840264442",
-    "2132496028469170620",
-    "2132094435580395832",
-    "2132411702801031480",
-    "2132050835702218755",
-    "2131338843106222334",
-    "2131871213580677265",
-    "2132051696654131412",
-    "2131914526719119766",
-    "2132099041542508998",
-    "2131445742094946599",
-    "2131425044240998453",
-    "2131703291306250741",
-    "2130103933054193669",
-    "2131511427445690694",
-    "2131470322184732759",
-    "2131405767878037629",
-    "2131022542194512165"
+    "2131943864051060925"
   ],
   "processed_tweet_ids": [
     "2132964195440492955",
@@ -352,7 +339,14 @@
     "2136797671822160003",
     "2137330186840396031",
     "2137135184050815096",
-    "2137237774482960440"
+    "2137237774482960440",
+    "2137719526162858209",
+    "2137678519446438205",
+    "2137502947429040315",
+    "2137534239742587003",
+    "2137481181897625825",
+    "2137430405007409317",
+    "2137405298893533666"
   ],
   "installed": [
     {
@@ -536,6 +530,25 @@
       "repo_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "from_version": "1.16.0",
       "to_version": "1.17.0"
+    },
+    {
+      "tweet_id": "2137719526162858209",
+      "tweet_url": "https://x.com/halfxai/status/2137719526162858209",
+      "source_author": "@halfxai",
+      "decision": "updated",
+      "action": "updated_doc",
+      "target": "docs/ui-frontend-libraries.md",
+      "reason": "Lista acionável de libs open-source de animação UI para construção de sites (Liquid Glass React, Motion/motiondivision, NumberFlow, dnd kit, Magic UI, Bezier Easing; refs também a Animate UI/Motion Primitives/React Bits já conhecidos). Atualizado doc de referência no stack; nenhum pacote instalado (escolha depende do stack alvo).",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z",
+      "repo_urls": [
+        "https://github.com/rdev/liquid-glass-react",
+        "https://github.com/motiondivision/motion",
+        "https://github.com/barvian/number-flow",
+        "https://github.com/clauderic/dnd-kit",
+        "https://github.com/magicuidesign/magicui",
+        "https://github.com/gre/bezier-easing"
+      ]
     }
   ],
   "skipped": [
@@ -1400,6 +1413,60 @@
       "reason": "Promoção de VPS grátis (devsky.cloud) voltada a Muse/agentes; hospedagem genérica sem recurso instalável específico para OpenCode ou workflow de construção de sites.",
       "tweet_posted_at": "2026-12-27",
       "timestamp": "2026-12-28T08:02:46Z"
+    },
+    {
+      "tweet_id": "2137678519446438205",
+      "tweet_url": "https://x.com/reoli_dev/status/2137678519446438205",
+      "source_author": "@reoli_dev",
+      "decision": "skipped",
+      "reason": "Review pessoal de workflow com agentes.chat/openbot/grokbot/dot/muse; sem artefato instalável/acionável para OpenCode ou site-building.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z"
+    },
+    {
+      "tweet_id": "2137502947429040315",
+      "tweet_url": "https://x.com/_zheergen/status/2137502947429040315",
+      "source_author": "@_zheergen",
+      "decision": "skipped",
+      "reason": "Coleção de indicadores Pine Script/TradingView (SMC/ICT/harmônicos/liquidez/Squeeze); nicho trading, fora do escopo OpenCode/site-building.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z"
+    },
+    {
+      "tweet_id": "2137534239742587003",
+      "tweet_url": "https://x.com/Principia_X/status/2137534239742587003",
+      "source_author": "@Principia_X",
+      "decision": "skipped",
+      "reason": "Lista de repos para análise de memecoins com Claude (GMGN/CabalSpy/pump.fun etc.); foco memecoin, não OpenCode/site-building.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z"
+    },
+    {
+      "tweet_id": "2137481181897625825",
+      "tweet_url": "https://x.com/magdiel_rb/status/2137481181897625825",
+      "source_author": "@magdiel_rb",
+      "decision": "skipped",
+      "reason": "Conceito/prompt genérico de 'empresa de 1 pessoa com agentes' (estrutura de pastas); sem skill/MCP/repo instalável concreto para OpenCode.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z"
+    },
+    {
+      "tweet_id": "2137430405007409317",
+      "tweet_url": "https://x.com/Lovislexus/status/2137430405007409317",
+      "source_author": "@Lovislexus",
+      "decision": "skipped",
+      "reason": "Blood Browser/Bloodwright (browser+Playwright compat para agentes) é ferramenta standalone; não é skill/MCP/plugin OpenCode e não agrega sobre browse/Playwright já configurados.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z"
+    },
+    {
+      "tweet_id": "2137405298893533666",
+      "tweet_url": "https://x.com/kukasolana/status/2137405298893533666",
+      "source_author": "@kukasolana",
+      "decision": "skipped",
+      "reason": "Recomendação do solanabr/ai-kit (Claude/Codex Solana builder kit: hooks/commands/settings/plugin). Nicho Solana-específico, não relevante para OpenCode geral nem site-building; sem instalação.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-29T08:10:01Z"
     }
   ],
   "notes": [
@@ -1415,6 +1482,7 @@
     "2026-12-22 run: checked X bookmarks via browse (Itens Salvos tab selected, 38 unique visible after scroll). 8 new eligible tweets (2026-12-20/21). Installed/imported 3 reference docs: ui-frontend-libraries.md (UI libs for site building), security-skills-sh-leaderboardcoup-2026-12.md (skills.sh malware advisory), seo-geo-aeo-ai-search.md (GEO/AEO checklist). Skipped 5 non-installable/non-relevant (forex EA, crypto bot, Muse auto-learn prompt, Stanford CS329Z reference-only x2). No opencode-x-imports changes; no push. Push não realizado (remote origin configurado; pendente).",
     "2026-12-23 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history). 84 unique visible; 4 new IDs (2135461679756398958, 2135216304747381022, 2134855809553101265, 2135171015734894909). Installed/imported: garimpo-de-ofertas (thallisribeiro, MIT) as submodule in opencode-x-imports/imports/garimpo-de-ofertas; ship-it (samsantosb, MIT, OpenCode-supported) as submodule in opencode-x-imports/imports/ship-it; reverse-api-engineer skill (kalil0321, MIT, OpenCode-supported) copied to opencode-mcp-stack/skills/reverse-api-engineer and ~/.config/opencode/skills/reverse-api-engineer. Skipped 2135216304747381022 (meme/non-actionable). harness2 from GitTrend0x list already installed (no update). No push performed; remotes exist but push left pending per instruction.",
     "2026-12-25 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history). 285 unique visible IDs; 189 not previously processed, but 169 were older than cutoff boundary (<2133353572641169547, <=2026-12-16 context) and were bulk-added to processed_tweet_ids. 20 candidates >= boundary evaluated: 1 real update (chrome-devtools-mcp npm package 1.16.0->1.17.0 in ~/.local/share/mcp-node; MCP already configured in opencode.json), 19 skipped (non-OpenCode / no installable artifact / Muse-specific / proprietary / standalone unrelated). No opencode-x-imports changes; no push.",
-    "2026-12-26 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history but Bookmarks tab confirmed). Extracted 75 visible bookmark tweets after scroll; 0 new vs processed_tweet_ids (all already processed). No relevant OpenCode installs/updates. No opencode-x-imports changes; no push. Push não realizado (remote origin configurado; pendente)."
+    "2026-12-26 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history but Bookmarks tab confirmed). Extracted 75 visible bookmark tweets after scroll; 0 new vs processed_tweet_ids (all already processed). No relevant OpenCode installs/updates. No opencode-x-imports changes; no push. Push não realizado (remote origin configurado; pendente).",
+    "2026-12-29 run (scheduled): reviewed X bookmarks via browse (Brave) on /i/history?tab=SAVED; confirmed Itens Salvos selected. Extracted 37 visible saved tweets (scrolled). 7 new IDs since last run (2026-12-28) all posted 2026-12-28 >= process_saved_tweets_from. 1 relevant/actionable for site-building UI animation refs: @halfxai 2137719526162858209 -> updated docs/ui-frontend-libraries.md with 6 libs (rdev/liquid-glass-react, motiondivision/motion, barvian/number-flow, clauderic/dnd-kit, magicuidesign/magicui, gre/bezier-easing); no package install. 6 skipped (personal workflow no artifact, Pine Script trading, memecoin Claude repos, generic agent-company prompt, Blood Browser standalone, Solana-specific ai-kit). No opencode-x-imports changes. Remote origin exists (https://github.com/danielszki/opencode-mcp-stack.git) but push not attempted in this run; push pending."
   ]
 }
