@@ -3,9 +3,10 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-30T08:05:21Z",
-  "last_success_at": "2026-12-30T08:05:21Z",
+  "last_run_at": "2026-12-31T21:11:36Z",
+  "last_success_at": "2026-12-31T21:11:36Z",
   "last_seen_tweet_ids": [
+    "2137743032351133861",
     "2137135184050815096",
     "2137237774482960440",
     "2136711761487425866",
@@ -358,7 +359,8 @@
     "2137534239742587003",
     "2137481181897625825",
     "2137430405007409317",
-    "2137405298893533666"
+    "2137405298893533666",
+    "2137743032351133861"
   ],
   "installed": [
     {
@@ -527,6 +529,18 @@
       "reason": "Workflow acionável para construir sites/propostas com OpenCode: página HTML única de orçamento interativo com 3 pacotes, adicionais por checkbox, total/prazo em tempo real (tabular-nums) e WhatsApp pré-preenchido. Transformado em skill instalável no stack e global.",
       "tweet_posted_at": "2026-12-27",
       "timestamp": "2026-12-28T08:02:46Z"
+    },
+    {
+      "tweet_id": "2137743032351133861",
+      "tweet_url": "https://x.com/Jackmudr/status/2137743032351133861",
+      "source_author": "@Jackmudr",
+      "action": "installed_standalone_in_x_imports",
+      "target": "/home/mint/opencode/opencode-x-imports/imports/awesome-design-md",
+      "repo_url": "https://github.com/VoltAgent/awesome-design-md",
+      "source_commit": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
+      "reason": "Coleção MIT de ~130 arquivos DESIGN.md (Apple, Stripe, Linear, Notion, Nike etc.) para o OpenCode gerar UI consistente seguindo o design system da marca; diretamente útil para construir/melhorar sites com OpenCode. Importado como submodule em opencode-x-imports com nota de uso.",
+      "tweet_posted_at": "2026-12-28",
+      "timestamp": "2026-12-31T21:11:36Z"
     }
   ],
   "updated": [
@@ -1495,6 +1509,7 @@
     "2026-12-23 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history). 84 unique visible; 4 new IDs (2135461679756398958, 2135216304747381022, 2134855809553101265, 2135171015734894909). Installed/imported: garimpo-de-ofertas (thallisribeiro, MIT) as submodule in opencode-x-imports/imports/garimpo-de-ofertas; ship-it (samsantosb, MIT, OpenCode-supported) as submodule in opencode-x-imports/imports/ship-it; reverse-api-engineer skill (kalil0321, MIT, OpenCode-supported) copied to opencode-mcp-stack/skills/reverse-api-engineer and ~/.config/opencode/skills/reverse-api-engineer. Skipped 2135216304747381022 (meme/non-actionable). harness2 from GitTrend0x list already installed (no update). No push performed; remotes exist but push left pending per instruction.",
     "2026-12-25 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history). 285 unique visible IDs; 189 not previously processed, but 169 were older than cutoff boundary (<2133353572641169547, <=2026-12-16 context) and were bulk-added to processed_tweet_ids. 20 candidates >= boundary evaluated: 1 real update (chrome-devtools-mcp npm package 1.16.0->1.17.0 in ~/.local/share/mcp-node; MCP already configured in opencode.json), 19 skipped (non-OpenCode / no installable artifact / Muse-specific / proprietary / standalone unrelated). No opencode-x-imports changes; no push.",
     "2026-12-26 run: checked X bookmarks via browse (Itens Salvos selected; /i/bookmarks redirected to /i/history but Bookmarks tab confirmed). Extracted 75 visible bookmark tweets after scroll; 0 new vs processed_tweet_ids (all already processed). No relevant OpenCode installs/updates. No opencode-x-imports changes; no push. Push não realizado (remote origin configurado; pendente).",
-    "2026-12-29 run (scheduled): reviewed X bookmarks via browse (Brave) on /i/history?tab=SAVED; confirmed Itens Salvos selected. Extracted 37 visible saved tweets (scrolled). 7 new IDs since last run (2026-12-28) all posted 2026-12-28 >= process_saved_tweets_from. 1 relevant/actionable for site-building UI animation refs: @halfxai 2137719526162858209 -> updated docs/ui-frontend-libraries.md with 6 libs (rdev/liquid-glass-react, motiondivision/motion, barvian/number-flow, clauderic/dnd-kit, magicuidesign/magicui, gre/bezier-easing); no package install. 6 skipped (personal workflow no artifact, Pine Script trading, memecoin Claude repos, generic agent-company prompt, Blood Browser standalone, Solana-specific ai-kit). No opencode-x-imports changes. Remote origin exists (https://github.com/danielszki/opencode-mcp-stack.git) but push not attempted in this run; push pending."
+    "2026-12-29 run (scheduled): reviewed X bookmarks via browse (Brave) on /i/history?tab=SAVED; confirmed Itens Salvos selected. Extracted 37 visible saved tweets (scrolled). 7 new IDs since last run (2026-12-28) all posted 2026-12-28 >= process_saved_tweets_from. 1 relevant/actionable for site-building UI animation refs: @halfxai 2137719526162858209 -> updated docs/ui-frontend-libraries.md with 6 libs (rdev/liquid-glass-react, motiondivision/motion, barvian/number-flow, clauderic/dnd-kit, magicuidesign/magicui, gre/bezier-easing); no package install. 6 skipped (personal workflow no artifact, Pine Script trading, memecoin Claude repos, generic agent-company prompt, Blood Browser standalone, Solana-specific ai-kit). No opencode-x-imports changes. Remote origin exists (https://github.com/danielszki/opencode-mcp-stack.git) but push not attempted in this run; push pending.",
+    "2026-12-31 run (scheduled): reviewed X bookmarks via browse (Brave) — /i/bookmarks redirecionou para /i/history, aba 'Itens Salvos' já selecionada. Topo da lista com 13 tweets visíveis (mais recentes, 26–28 dez) + scroll; 1 novo ID desde a última execução: 2137743032351133861 (@Jackmudr, 28/12) apontando para github.com/VoltAgent/awesome-design-md. Instalado como submodule em opencode-x-imports/imports/awesome-design-md (commit 990a5dcc...) + nota notes/awesome-design-md.md e README; commit 42315e4 em opencode-x-imports. Demais 12 visíveis já estavam em processed_tweet_ids (incluindo os 7 processados em 29/12). Nenhuma atualização de skill/MCP existente. Push não realizado (remotes origin configurados em ambos os repos; pendente)."
   ]
 }
