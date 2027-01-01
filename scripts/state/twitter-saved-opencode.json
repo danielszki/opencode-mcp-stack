@@ -3,8 +3,8 @@
   "purpose": "Track X/Twitter saved tweets processed for OpenCode install/update automation.",
   "ignore_saved_tweets_on_or_before": "2026-12-16",
   "process_saved_tweets_from": "2026-12-17",
-  "last_run_at": "2026-12-31T21:11:36Z",
-  "last_success_at": "2026-12-31T21:11:36Z",
+  "last_run_at": "2027-01-01T06:04:34Z",
+  "last_success_at": "2027-01-01T06:04:34Z",
   "last_seen_tweet_ids": [
     "2137743032351133861",
     "2137135184050815096",
